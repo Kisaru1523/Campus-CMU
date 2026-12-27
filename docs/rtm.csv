@@ -1,11 +1,9 @@
-﻿Item,Risks,Planned technique,Test case IDs,Status
-F1,R10,Scenario-based (โหลดโปรไฟล์หลังเข้าสู่ระบบ),,
-F2,R10,Decision Table,,
-F3,"R6, R10","BVA, ตรวจการแสดงรูป",,
-F4,"R7, R9","EP, Load Testing",,
-F5,"R1, R10, R12","State Transition, Usability",,
-F6,"R2, R4","BVA, State Transition",,
-F7,"R3, R2","BVA, State Transition",,
-F8,"R5, R8","State Transition, Scenario-based",,
-F9,R2,State Transition,,
-F11,R11,State Transition,,
+﻿item,risks,planned_technique,test_case_ids,status
+F1,"R2,R5","Role & negative/authz tests",,
+F2,"R4","Decision table, EP",,
+F3,"R5,R6","BVA, negative/authz tests",,
+F4,"R7,R9","EP, k6 load test",,
+F5,"R1,R2,R4","State transition, concurrency/idempotency",,
+F6,"R1,R3","State transition",,
+F7,"R5,R8","Scenario-based, state transition",,
+```[cite: 39, 40]
